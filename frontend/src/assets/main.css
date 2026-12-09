@@ -1,0 +1,10 @@
+
+@import './base.css';
+
+/* 应用根容器：占据整个浏览器视口 */
+#app {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
